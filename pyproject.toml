@@ -67,7 +67,7 @@ Repository = "https://github.com/tschm/cosa"
 # dependencies precisely because they need a license the test suite must not assume.
 [project.optional-dependencies]
 reference = [
-    "clarabel>=0.9",
+    "clarabel>=0.11.1",
     "cvxpy>=1.9.4",
 ]
 mosek = [
@@ -91,7 +91,7 @@ DEP002 = ["clarabel", "gurobipy", "mosek"]
 
 [dependency-groups]
 test = [
-    "clarabel>=0.9",
+    "clarabel>=0.11.1",
     "cvxpy>=1.9.4",
     "hypothesis>=6.173.2",
     "pytest>=9.2.0",

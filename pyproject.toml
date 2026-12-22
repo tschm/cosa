@@ -107,6 +107,12 @@ test = [
 # version is dynamic and skips those two assertions.
 pytest-rhiza = "pytest-rhiza==0.6.0"
 
+# scipy is BSD-3-Clause, but its License metadata is the whole bundled licence text,
+# including the vendored GCC runtime ("GPL-3.0-or-later WITH GCC-exception-3.1",
+# "LGPL-2.1-or-later"). The partial-match scan trips over those substrings. That is a
+# false positive, so scipy is exempted by name and the fail-on list stays as it is.
+license-ignore-packages = ["scipy"]
+
 [tool.bumpversion]
 # `current_version = "0.1.0"` and the [[tool.bumpversion.files]] entry that rewrote
 # [project].version are both gone: the version is dynamic (see [tool.hatch.version]), so
